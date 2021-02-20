@@ -46,9 +46,9 @@ This diagram was created in Visual Studio, but it is a feature that must be adde
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
 | 01 | Miles to Feet | miles = 1.0 | 5280 | 5280 feet | ok |
-| 02 | Miles to Feet | miles = 2.0 | 10560 |  | |
+| 02 | Miles to Feet | miles = 2.0 | 10560 | 10560 feet | |
 | 03 | Feet to Miles | feet = 5280 | 1.0 | 1 miles | |
-| 04 | Feet to Miles | feet = 10560 | 2.0 |  | |
+| 04 | Feet to Miles | feet = 10560 | 2.0 | 2 miles  | |
 | 05 | Miles to Metres | miles = 1.0 | 1609.34.... |  | |
 | 06 | Miles to Metres | miles = 1.0 | 3218.69 |  | |
 | 07 | Metres to Miles | metres = 1609.34 | 1.0 | First friendly value | |
