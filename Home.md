@@ -66,8 +66,8 @@ This diagram was created in Visual Studio, but it is a feature that must be adde
 | 03 | Invalid number | choice = "miles" | Error Message |  | |
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Have more choices such as yards, inches kilometre
+2. Could produce diagrams or images to show the comparing of the distances
+3. Have a voice output.
+4. Have a font size edit so visually impaired people can see more clearly
+5. Have different colours of text for the different measurements
