@@ -49,8 +49,8 @@ This diagram was created in Visual Studio, but it is a feature that must be adde
 | 02 | Miles to Feet | miles = 2.0 | 10560 | 10560 feet |All tests have been saved as screenshots in images  file. |
 | 03 | Feet to Miles | feet = 5280 | 1.0 | 1 miles | All tests have been saved as screenshots in images  file.|
 | 04 | Feet to Miles | feet = 10560 | 2.0 | 2 miles  |All tests have been saved as screenshots in images  file. |
-| 05 | Miles to Metres | miles = 1.0 | 1609.34.... | 1609.34 |All tests have been saved as screenshots in images  file. |
-| 06 | Miles to Metres | miles = 1.0 | 3218.69 | 8 metres | All tests have been saved as screenshots in images  file.|
+| 05 | Miles to Metres | miles = 1.0 | 1609.34.... | 8 meters |All tests have been saved as screenshots in images  file. |
+| 06 | Miles to Metres | miles = 1.0 | 3218.69 | 8 meters| All tests have been saved as screenshots in images  file.|
 | 07 | Metres to Miles | metres = 1609.34 | 1.0 | First friendly value | All tests have been saved as screenshots in images  file.|
 | 08 | Miles to Metres | metres = 3218.69 | 2.0 |  |All tests have been saved as screenshots in images  file. |
 | 09 | Metres to Feet | metres = 1.0 | 3.28084 |  | All tests have been saved as screenshots in images  file.|
