@@ -56,7 +56,7 @@ This diagram was created in Visual Studio, but it is a feature that must be adde
 | 09 | Metres to Feet | metres = 1.0 | 3.28084 | 8 feet | All tests have been saved as screenshots in images  file.|
 | 10 | Metres to Feet | metres = 2.0 | 6.56168 | 8 feet |All tests have been saved as screenshots in images  file. |
 | 11 | Feet to Metres | feet = 3.28084 | 1.0 | 0.99... = 1.0 | All tests have been saved as screenshots in images  file.|
-| 12 | Feet to Metres | feet = 6.56168 | 2.0 |  |All tests have been saved as screenshots in images  file. |
+| 12 | Feet to Metres | feet = 6.56168 | 2.0 | 1.99... = 2.0 |All tests have been saved as screenshots in images  file. |
 
 ## Invalid Data
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
