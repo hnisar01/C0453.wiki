@@ -53,8 +53,8 @@ This diagram was created in Visual Studio, but it is a feature that must be adde
 | 06 | Miles to Metres | miles = 1.0 | 3218.69 | 8 meters| All tests have been saved as screenshots in images  file.|
 | 07 | Metres to Miles | metres = 1609.34 | 1.0 | 1.0.... | All tests have been saved as screenshots in images  file.|
 | 08 | Metres to Miles | metres = 3218.69 | 2.0 | 8 meters |All tests have been saved as screenshots in images  file. |
-| 09 | Metres to Feet | metres = 1.0 | 3.28084 |  | All tests have been saved as screenshots in images  file.|
-| 10 | Metres to Feet | metres = 2.0 | 6.56168 |  |All tests have been saved as screenshots in images  file. |
+| 09 | Metres to Feet | metres = 1.0 | 3.28084 | 8 feet | All tests have been saved as screenshots in images  file.|
+| 10 | Metres to Feet | metres = 2.0 | 6.56168 | 8 feet |All tests have been saved as screenshots in images  file. |
 | 11 | Feet to Metres | feet = 3.28084 | 1.0 |  | All tests have been saved as screenshots in images  file.|
 | 12 | Feet to Metres | feet = 6.56168 | 2.0 |  |All tests have been saved as screenshots in images  file. |
 
