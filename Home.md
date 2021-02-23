@@ -61,9 +61,9 @@ This diagram was created in Visual Studio, but it is a feature that must be adde
 ## Invalid Data
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Invalid distance | miles = 1.0m | Error Message |  | |
-| 02 | Invalid unit | choice = 55 | Error Message |  | |
-| 03 | Invalid number | choice = "miles" | Error Message |  | |
+| 01 | Invalid distance | miles = 1.0m | Error Message | no error message and proceeds with next process but does not show what distances have been chosen | All tests have been saved as screenshots in images  file.|
+| 02 | Invalid unit | choice = 55 | Error Message |  | All tests have been saved as screenshots in images  file.|
+| 03 | Invalid number | choice = "miles" | Error Message |  |All tests have been saved as screenshots in images  file. |
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Have more choices such as yards, inches kilometre
