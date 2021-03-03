@@ -55,8 +55,8 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
 | 01 | Output Heading | Run |Body Mass Index Calculator By Hassan Nisar | Body Mass Index Calculator By Hassan Nisar| All tests have been saved|
-| 02 | Input Metric | Please enter your choice 1 | Please enter your weight in pounds and Please enter your height in inches | Please enter your weight in pounds and Please enter your height in inches | |
-| 03 | Input Imperial | feet = 5280 |  |  | |
+| 02 | Input Imperial | Please enter your choice 1 | Please enter your weight in pounds and Please enter your height in inches | Please enter your weight in pounds and Please enter your height in inches |All tests have been saved |
+| 03 | Input Metric | Please enter your choice 2 | Please enter your weight in kg and Please enter your height in centimetres | Please enter your weight in kg and Please enter your height in centimetres |All tests have been saved |
 | 04 | Calculate Metric | Metric has |  |   | |
 | 05 | Calculate Imperial | Imperial has |  |  | |
 | 06 | Output Metric | Metric is |  | | |
@@ -66,9 +66,10 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | 10 | Input Pounds | Pounds = 158 | Calculates BMI | Your BMI index is 158 | |
 | 11 | Input Feet | Feet = |  |  | |
 | 12 | Input Inches | Inches = 67 | Calculates BMI | Your BMI index is 158 | |
-| 13 | Input Kilograms | Kilograms =  |  |  | |
+| 13 | Input Kilograms | Kilograms = 72 | Calculates BMI | Your BMI index is 72 | All tests have been saved|
+| 13 | Input Centimetres | Centimetres = 172 | Calculates BMI | Your BMI index is 72 |All tests have been saved |
 | 13 | Input Meters | Meters =  |  |  | |
-| 14 | Output BMI | Meters =  |  |  | |
+| 14 | Output BMI | Inputted Metric Values Kg = 72 and height = 172 | Your BMI index is | Your BMI index is 72 | All tests have been saved|
 
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
