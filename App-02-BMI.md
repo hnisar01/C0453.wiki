@@ -55,8 +55,8 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Have Diagrams at the end to show the comparison between healthy individual and the individual itself.
+2. Have a method that allows the user to see how much they need to lose or gain to reach their preferred BMI.
+3. Allow the Data to be saved for medical purposes.
+4. Allow the Data to be shared in more than one language.
+5. Have methods so age can be inputted to show where an average individual of that age BMI should be at.
