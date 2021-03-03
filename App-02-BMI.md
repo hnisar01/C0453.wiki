@@ -50,9 +50,24 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
     
 ### BMI Chart Used
 ![BMI Chart](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI_Chart.jpg)
-### Black Box **OR** Unit Tests (48 Marks)
-*The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
-*Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
+## Testing: Black Box (48 Marks)
+## Valid Data
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
+| 01 | Output Heading | Run | | |  |
+| 02 | Input Metric | Kilograms and  |  |  | |
+| 03 | Input Imperial | feet = 5280 |  |  | |
+| 04 | Calculate Metric | Metric has |  |   | |
+| 05 | Calculate Imperial | Imperial has |  |  | |
+| 06 | Output Metric | Metric is |  | | |
+| 07 | Output Imperial | Imperial is | |  | |
+| 08 | Allow choices | Choose  |  |  | |
+| 09 | Choice of Feet | Feet = |  |  | |
+| 10 | Choice of Kilograms | Kilograms = |  |  | |
+| 11 | Choice of Inches | Inches = |  |  | |
+| 12 | Choice of Stones | Stones = |  |  | |
+| 13 | Choice of Meters | Meters =  |  |  | |
+
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Have Diagrams at the end to show the comparison between healthy individual and the individual itself.
