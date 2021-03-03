@@ -54,19 +54,21 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ## Valid Data
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Output Heading | Run | | |  |
-| 02 | Input Metric | Kilograms and  |  |  | |
+| 01 | Output Heading | Run |Body Mass Index Calculator By Hassan Nisar | Body Mass Index Calculator By Hassan Nisar| All tests have been saved|
+| 02 | Input Metric | Please enter your choice 1 | Please enter your weight in pounds and Please enter your height in inches | Please enter your weight in pounds and Please enter your height in inches | |
 | 03 | Input Imperial | feet = 5280 |  |  | |
 | 04 | Calculate Metric | Metric has |  |   | |
 | 05 | Calculate Imperial | Imperial has |  |  | |
 | 06 | Output Metric | Metric is |  | | |
 | 07 | Output Imperial | Imperial is | |  | |
-| 08 | Allow choices | Choose  |  |  | |
-| 09 | Choice of Feet | Feet = |  |  | |
-| 10 | Choice of Kilograms | Kilograms = |  |  | |
-| 11 | Choice of Inches | Inches = |  |  | |
-| 12 | Choice of Stones | Stones = |  |  | |
-| 13 | Choice of Meters | Meters =  |  |  | |
+| 08 | Allow choices | Run | Please enter your Choice | Please enter your Choice |Choose between Imperial and Metric |
+| 09 | Input Stones | Stones = |  |  | |
+| 10 | Input Pounds | Pounds = 158 | Calculates BMI | Your BMI index is 158 | |
+| 11 | Input Feet | Feet = |  |  | |
+| 12 | Input Inches | Inches = 67 | Calculates BMI | Your BMI index is 158 | |
+| 13 | Input Kilograms | Kilograms =  |  |  | |
+| 13 | Input Meters | Meters =  |  |  | |
+| 14 | Output BMI | Meters =  |  |  | |
 
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
