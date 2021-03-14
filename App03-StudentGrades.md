@@ -22,7 +22,7 @@ The first version of this application will allow a tutor to enter a single mark 
 ### UML: Use Case Diagram (12 Marks)
 *to be inserted by the student*
 ### UML: Class Diagram (16 Marks)
-*to be inserted by the student*
+https://github.com/hnisar01/C0453/blob/master/ConsoleAppProject/Images/ClassDiagram1.cd
 ## Testing
 ### Example Screen Shots (36 Marks)
 *Screen shots to be inserted by the student, should include examples of each of the features and the student's name*
