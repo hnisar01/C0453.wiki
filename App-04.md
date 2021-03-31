@@ -33,7 +33,7 @@ The user can:-
 *NONE*
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. 
+1. Add a method to tag another author
 2. Improvement, Extension or limitation
 3. Improvement, Extension or limitation
 4. Improvement, Extension or limitation
