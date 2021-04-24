@@ -16,14 +16,14 @@ or
 *The student must remove these general features and replace them with a specific game description and list of proposed game features to gain the specified marks.  The deadline is Week 11*
 
 The game must contain the following general features
-1. The player can move a character around the screen to accomplish some objective.
-2. Other moving objects/characters will try to stop the player accomplishing their objective.
-2. As the player proceeds their score can be increased by certain acts.
-3. As the player proceeds their time/health/energy or some other attribute will be decreased by certain acts.
-4. There should be graphical setting or background for the game.
-5. The game should contain collision detection between the player object and other objects such as fixed objects such as walls, trees, rocks.
-6. One extra features that extent/improve the general requirements such as animated characters, rotation, movement in all directions, sound effects, music.
-7. If working in teams the game must contain one level for each team member (e.g. team of 3 needs three levels)
+1. The player must move to the nearest coin to receive more health.
+2. The dog will move around the screen trying to hit the player to achieve more health/score
+2. As the player moves around items will be around the screen to boost their health/score
+3. As the game continues the players health shall be decreased if they are unable to achieve boosts.
+4. A necessary asset for this game is a graphical setting or a background
+5. The game should prevent the player from hitting other objects/players or they shall lose the game.
+6. An additional feature of the choosing must be added as an extension of the game.
+7. If in groups or pair each member must make a stage/level for themselves.
 
 #  Extra Features
 By far the simplest game to go for is one where each sprite is simply a single image, and the player controlling the player sprite can only move in 2 or 4 directions.  The following extra features are ranked in order of difficulty.
@@ -52,8 +52,8 @@ The majority of the marks > 70% are for a simple working game.
 *An live demonstration or video example of loosing the game*
 # Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. To be able to choose between each character
+2. To be able to have Multiplayer
+3. Have different controls as keyboard or to be able to connect a console controller
+4. Have split screen for two players
+5. Have a database where high scores can be saved
