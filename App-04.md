@@ -33,9 +33,9 @@ The user can:-
 *NONE*
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Add a method to tag another author
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Add a method to tag another author.
+2. Add a method to like or comment on others posts.
+3. A method to display many images at once.
+4. A method to limit the amounts of comments that can be added.
+5. A method to prevent harsh comments/bad language
 
